@@ -7,16 +7,15 @@ export function FeatureHighlight() {
     <section className="relative py-16 sm:py-24 bg-gradient-to-b from-background via-background to-muted/30">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-2 items-center">
-          {/* Left - Image Placeholder */}
+          {/* Left - Dashboard Image */}
           <div className="relative hidden lg:block order-2 lg:order-1">
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 via-accent/10 to-transparent rounded-2xl blur-3xl" />
-            <Card className="relative h-96 bg-card border-border overflow-hidden group">
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-6xl mb-4">💼</div>
-                  <p className="text-muted-foreground text-sm">ডিজিটাল ড্যাশবোর্ড</p>
-                </div>
-              </div>
+            <Card className="relative h-96 bg-card border-border overflow-hidden group shadow-xl">
+              <img
+                src="/Screenshot_31.png"
+                alt="iMES Dashboard"
+                className="w-full h-full object-cover"
+              />
             </Card>
           </div>
 

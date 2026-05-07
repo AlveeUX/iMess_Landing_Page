@@ -1,6 +1,5 @@
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { Smartphone } from 'lucide-react';
 
 export function MobileAppSection() {
   return (
@@ -13,38 +12,22 @@ export function MobileAppSection() {
         <div className="grid gap-12 lg:grid-cols-2 items-center">
           {/* Left - Phone Mockups */}
           <div className="relative hidden lg:flex justify-center items-center gap-6">
-            {/* Phone 1 */}
-            <Card className="relative w-40 h-80 bg-card border-border overflow-hidden shadow-lg">
-              <div className="absolute top-0 left-0 right-0 h-8 bg-foreground/10 flex items-center justify-center text-xs font-semibold">
-                iMES App
-              </div>
-              <div className="p-4 pt-12 space-y-3 text-xs text-muted-foreground">
-                <div className="h-16 bg-primary/10 rounded-lg flex items-center justify-center">
-                  <Smartphone className="h-6 w-6 text-primary" />
-                </div>
-                <div className="space-y-2">
-                  <div className="h-2 bg-muted rounded w-3/4" />
-                  <div className="h-2 bg-muted rounded w-full" />
-                  <div className="h-2 bg-muted rounded w-2/3" />
-                </div>
-              </div>
+            {/* Phone 1 - Meals */}
+            <Card className="relative w-44 h-96 bg-card border-border overflow-hidden shadow-xl">
+              <img
+                src="/Screenshot_32.png"
+                alt="iMES Meals Screen"
+                className="w-full h-full object-cover"
+              />
             </Card>
 
-            {/* Phone 2 */}
-            <Card className="relative w-40 h-80 bg-card border-border overflow-hidden shadow-lg transform translate-y-8">
-              <div className="absolute top-0 left-0 right-0 h-8 bg-foreground/10 flex items-center justify-center text-xs font-semibold">
-                iMES App
-              </div>
-              <div className="p-4 pt-12 space-y-3 text-xs text-muted-foreground">
-                <div className="h-16 bg-accent/10 rounded-lg flex items-center justify-center">
-                  <Smartphone className="h-6 w-6 text-accent" />
-                </div>
-                <div className="space-y-2">
-                  <div className="h-2 bg-muted rounded w-2/3" />
-                  <div className="h-2 bg-muted rounded w-full" />
-                  <div className="h-2 bg-muted rounded w-3/4" />
-                </div>
-              </div>
+            {/* Phone 2 - Dashboard */}
+            <Card className="relative w-44 h-96 bg-card border-border overflow-hidden shadow-xl transform translate-y-8">
+              <img
+                src="/Screenshot_33.png"
+                alt="iMES Dashboard Screen"
+                className="w-full h-full object-cover"
+              />
             </Card>
           </div>
 

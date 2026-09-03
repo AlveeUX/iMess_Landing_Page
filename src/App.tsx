@@ -1,24 +1,24 @@
-import { Navbar } from '@/components/Navbar';
-import { HeroSection } from '@/components/HeroSection';
-import { ProblemSection } from '@/components/ProblemSection';
-import { FeatureHighlight } from '@/components/FeatureHighlight';
-import { FeaturesGrid } from '@/components/FeaturesGrid';
-import { HowItWorks } from '@/components/HowItWorks';
-import { PricingSection } from '@/components/PricingSection';
-import { MobileAppSection } from '@/components/MobileAppSection';
-import { Footer } from '@/components/Footer';
+import { BuiltForMesses } from "@/components/sections/BuiltForMesses";
+import { Faq } from "@/components/sections/Faq";
+import { Features } from "@/components/sections/Features";
+import { FinalCta } from "@/components/sections/FinalCta";
+import { Footer } from "@/components/sections/Footer";
+import { Hero } from "@/components/sections/Hero";
+import { HowItWorks } from "@/components/sections/HowItWorks";
+import { Nav } from "@/components/sections/Nav";
+import { Problem } from "@/components/sections/Problem";
 
 export function App() {
   return (
     <div className="w-full overflow-x-hidden bg-background">
-      <Navbar />
-      <HeroSection />
-      <ProblemSection />
-      <FeatureHighlight />
-      <FeaturesGrid />
+      <Nav />
+      <Hero />
+      <Problem />
       <HowItWorks />
-      <PricingSection />
-      <MobileAppSection />
+      <Features />
+      <BuiltForMesses />
+      <Faq />
+      <FinalCta />
       <Footer />
     </div>
   );

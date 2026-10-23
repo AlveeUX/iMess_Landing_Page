@@ -6,18 +6,18 @@ import { Card } from "@/components/ui/card";
 const PROBLEMS = [
   {
     icon: Users,
-    title: "Someone always miscounts.",
-    body: "A week of meals gets logged from memory, and it's never quite right.",
+    title: "কেউ না কেউ সবসময় হিসাবে ভুল করে।",
+    body: "এক সপ্তাহের মিল স্মৃতি থেকে লেখা হয়, আর সেটা কখনোই ঠিক হয় না।",
   },
   {
     icon: ReceiptText,
-    title: "Expenses vanish or double up.",
-    body: "One grocery run gets logged twice in the group chat; another never makes it in at all.",
+    title: "খরচ হারিয়ে যায়, নয়তো দুইবার লেখা হয়।",
+    body: "একবার বাজার করার হিসাব গ্রুপ চ্যাটে দুইবার লেখা হয়; আরেকবারেরটা কখনোই ওঠে না।",
   },
   {
     icon: CircleHelp,
-    title: "Month-end is a mystery.",
-    body: "By the time the final number shows up, nobody can explain how it was calculated — or defend it.",
+    title: "মাস শেষে হিসাব রহস্য হয়ে দাঁড়ায়।",
+    body: "শেষ সংখ্যাটা যখন আসে, তখন কেউ বলতে পারে না এটা কীভাবে হিসাব হলো — বা এর পক্ষে যুক্তি দিতে পারে না।",
   },
 ];
 
@@ -26,7 +26,7 @@ export function Problem() {
     <section className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <span className="text-sm font-semibold text-primary">You know this mess</span>
+          <span className="text-sm font-semibold text-primary">এই মেসের ঝামেলা আপনার চেনা</span>
         </Reveal>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-3">

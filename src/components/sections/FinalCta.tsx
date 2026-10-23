@@ -8,13 +8,13 @@ export function FinalCta() {
       <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
         <Reveal>
           <h2 className="font-heading text-3xl font-bold tracking-tight text-balance text-foreground sm:text-4xl">
-            Stop reconstructing the month by hand.
+            হাতে হিসাব মেলানো বন্ধ করুন।
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Get MessPilot running for your mess.
+            আপনার মেসে মেসপাইলট চালু করুন।
           </p>
           <Button size="lg" asChild className="mt-8">
-            <a href={APP_URL}>Get MessPilot for your mess</a>
+            <a href={APP_URL}>আপনার মেসের জন্য মেসপাইলট নিন</a>
           </Button>
         </Reveal>
       </div>

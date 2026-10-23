@@ -5,18 +5,18 @@ import { Reveal } from "@/components/Reveal";
 const STEPS = [
   {
     icon: Smartphone,
-    title: "Log it.",
-    body: "Meals, bazar, and deposits get entered right from your phone, the moment they happen.",
+    title: "লিখে রাখুন।",
+    body: "মিল, বাজার আর জমার হিসাব সাথে সাথে ফোন থেকেই লিখে ফেলুন।",
   },
   {
     icon: ShieldCheck,
-    title: "Get it approved.",
-    body: "Nothing counts until an admin confirms it — one tap, no spreadsheet reconciliation.",
+    title: "অনুমোদন করান।",
+    body: "অ্যাডমিন নিশ্চিত না করা পর্যন্ত কোনো এন্ট্রি হিসাবে ধরা হয় না — এক ট্যাপেই, কোনো স্প্রেডশিট মেলানো লাগে না।",
   },
   {
     icon: Eye,
-    title: "See the same number, always.",
-    body: "Every member sees the same live meal rate and balance — not a number someone typed up later.",
+    title: "সবাই একই সংখ্যা দেখুন, সবসময়।",
+    body: "প্রতিটা সদস্য একই লাইভ মিল রেট আর ব্যালেন্স দেখে — পরে কারো টাইপ করা কোনো সংখ্যা নয়।",
   },
 ];
 
@@ -26,7 +26,7 @@ export function HowItWorks() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <span className="text-sm font-semibold text-primary">
-            From meal to settled, in three steps
+            মিল থেকে হিসাব মেটানো পর্যন্ত, মাত্র তিন ধাপে
           </span>
         </Reveal>
 

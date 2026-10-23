@@ -13,33 +13,33 @@ import { Card } from "@/components/ui/card";
 const FEATURES = [
   {
     icon: Gauge,
-    title: "Live meal rate",
-    body: "Recalculated the instant a meal or an approved bazar entry changes. Nobody waits until month-end to find out what they owe.",
+    title: "লাইভ মিল রেট",
+    body: "কোনো মিল বা অনুমোদিত বাজারের এন্ট্রি বদলালেই সাথে সাথে নতুন করে হিসাব হয়ে যায়। কারো পাওনা-দেনা জানতে মাস শেষ হওয়া পর্যন্ত অপেক্ষা করতে হয় না।",
   },
   {
     icon: ShieldCheck,
-    title: "Built-in approval",
-    body: "Members submit; an admin approves. Nothing a member enters silently becomes truth — every number on the ledger has been signed off.",
+    title: "বিল্ট-ইন অনুমোদন ব্যবস্থা",
+    body: "সদস্যরা এন্ট্রি দেন; অ্যাডমিন অনুমোদন করেন। কোনো সদস্যের দেওয়া এন্ট্রি চুপচাপ সত্যি হয়ে যায় না — খাতার প্রতিটা সংখ্যাই যাচাই করা।",
   },
   {
     icon: History,
-    title: "A record nobody can edit away",
-    body: "Every change is logged and visible to every member. Nobody can rewrite what happened last week.",
+    title: "যে হিসাব কেউ মুছে ফেলতে পারে না",
+    body: "প্রতিটা পরিবর্তন লেখা থাকে আর সব সদস্য সেটা দেখতে পান। গত সপ্তাহে কী হয়েছিল, সেটা কেউ বদলে দিতে পারে না।",
   },
   {
     icon: SplitSquareHorizontal,
-    title: "Rent & utility bills, split automatically",
-    body: "Utility bills split evenly across active members; rent bills pre-filled from what each member actually owes.",
+    title: "বাসা ভাড়া আর ইউটিলিটি বিল, ভাগ হয় নিজে নিজেই",
+    body: "ইউটিলিটি বিল সক্রিয় সব সদস্যের মধ্যে সমানভাবে ভাগ হয়ে যায়; ভাড়ার বিলে প্রত্যেকের আসল পাওনা আগে থেকেই বসানো থাকে।",
   },
   {
     icon: CalendarCheck,
-    title: "Maid tracking, not just meals",
-    body: "A profile, a daily attendance calendar, and a live payable-amount card for the mess's household help.",
+    title: "শুধু মিল নয়, কাজের বুয়ার হিসাবও",
+    body: "মেসের বুয়ার জন্য প্রোফাইল, দৈনিক উপস্থিতির ক্যালেন্ডার, আর কত টাকা বকেয়া তার লাইভ কার্ড।",
   },
   {
     icon: Smartphone,
-    title: "Built for your phone",
-    body: "Large tap targets, 1–2 taps to log a meal. Nobody's opening a spreadsheet from their phone at 11pm again.",
+    title: "আপনার ফোনের জন্যই বানানো",
+    body: "বড় বড় বাটন, মিল লিখতে লাগে ১-২ ট্যাপ। রাত ১১টায় কাউকে আর ফোনে স্প্রেডশিট খুলতে হয় না।",
   },
 ];
 
@@ -48,7 +48,7 @@ export function Features() {
     <section id="features" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <span className="text-sm font-semibold text-primary">Features</span>
+          <span className="text-sm font-semibold text-primary">ফিচার</span>
         </Reveal>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

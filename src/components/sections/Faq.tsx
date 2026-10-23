@@ -8,34 +8,34 @@ import {
 
 const FAQS = [
   {
-    question: "Does this replace our WhatsApp group?",
+    question: "এটা কি আমাদের হোয়াটসঅ্যাপ গ্রুপের বদলে ব্যবহার করব?",
     answer:
-      "It replaces the bookkeeping part — logging meals, tracking who paid what, settling up. You can keep the group chat for everything else.",
+      "এটা শুধু হিসাব রাখার কাজটা বদলে দেয় — মিল লেখা, কে কত দিল সেটা ট্র্যাক করা, হিসাব মেটানো। বাকি সবকিছুর জন্য গ্রুপ চ্যাট রেখে দিতে পারেন।",
   },
   {
-    question: "Who can see what?",
+    question: "কে কী দেখতে পাবে?",
     answer:
-      "Every signed-in member sees the shared ledger, the live meal rate, and the full activity log — nothing is hidden between members. Editing is scoped: you can log and edit your own entries, an admin approves what counts.",
+      "লগইন করা প্রতিটা সদস্য শেয়ার করা খাতা, লাইভ মিল রেট, আর পুরো অ্যাক্টিভিটি লগ দেখতে পান — সদস্যদের মধ্যে কিছুই লুকানো থাকে না। এডিট করার ক্ষমতা সীমিত: নিজের এন্ট্রি নিজে লিখতে ও এডিট করতে পারবেন, আর অ্যাডমিন সেটা অনুমোদন করেন।",
   },
   {
-    question: "What if I enter something wrong?",
+    question: "ভুল কিছু লিখে ফেললে কী হবে?",
     answer:
-      "You can edit or clear your own pending entry any time before it's approved. Once approved, it's locked — ask your admin if it needs correcting.",
+      "অনুমোদনের আগে যেকোনো সময় নিজের পেন্ডিং এন্ট্রি এডিট বা মুছে ফেলতে পারবেন। একবার অনুমোদন হয়ে গেলে সেটা লক হয়ে যায় — ঠিক করতে হলে অ্যাডমিনকে বলুন।",
   },
   {
-    question: "Can more than one person manage the mess?",
+    question: "একের বেশি মানুষ কি মেস ম্যানেজ করতে পারবে?",
     answer:
-      "Yes — an admin can promote another member to admin, so the mess keeps running smoothly even if one person is away.",
+      "হ্যাঁ — একজন অ্যাডমিন অন্য কোনো সদস্যকে অ্যাডমিন বানাতে পারেন, যাতে একজন না থাকলেও মেস ঠিকঠাক চলতে থাকে।",
   },
   {
-    question: "Do I need to install anything?",
+    question: "কিছু কি ইনস্টল করতে হবে?",
     answer:
-      "No — MessPilot runs in your browser, on your phone or desktop, no app store required.",
+      "না — মেসপাইলট চলে আপনার ব্রাউজারে, ফোনে বা ডেস্কটপে, অ্যাপ স্টোরের দরকার নেই।",
   },
   {
-    question: "Is our data shared with other messes?",
+    question: "আমাদের তথ্য কি অন্য মেসের সাথে শেয়ার হয়?",
     answer:
-      "No — each MessPilot deployment serves one household's ledger only.",
+      "না — প্রতিটা মেসপাইলট ইনস্টলেশন শুধু একটা মেসের খাতা নিয়েই কাজ করে।",
   },
 ];
 
@@ -44,7 +44,7 @@ export function Faq() {
     <section id="faq" className="py-20 sm:py-28">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <span className="text-sm font-semibold text-primary">FAQ</span>
+          <span className="text-sm font-semibold text-primary">প্রশ্নোত্তর</span>
         </Reveal>
 
         <Reveal delay={100}>
